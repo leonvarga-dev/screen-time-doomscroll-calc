@@ -1,0 +1,32 @@
+{
+  "name": "screen-time-doomscroll-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT calculator & CLI quantifying annual/10-year waking hours reclaimed by capping daily short-video doomscrolling, plus an iOS FamilyControls friction checklist.",
+  "type": "module",
+  "main": "./src/calc.mjs",
+  "bin": {
+    "doomscroll-calc": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "screen-time",
+    "digital-wellbeing",
+    "focus",
+    "productivity",
+    "ios",
+    "familycontrols",
+    "cli"
+  ],
+  "author": "Leon Varga",
+  "license": "MIT",
+  "homepage": "https://locksquad.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leonvarga-dev/screen-time-doomscroll-calc.git"
+  }
+}
